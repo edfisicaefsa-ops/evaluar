@@ -1,4 +1,4 @@
-const CACHE_NAME = 'efsa-app-v1';
+const CACHE_NAME = 'efsa-app-v4';
 const ASSETS = [
   './',
   './index.html',
